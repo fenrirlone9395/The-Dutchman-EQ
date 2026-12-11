@@ -1,6 +1,26 @@
 # The Dutchman EQ
 
-10バンドのパラメトリック EQ。4種類の Bell カーブ、独立した ANALOG ステージ、入出力メーター、リアルタイム・アナライザーを備えています。
+Precision meets Musicality.
+
+The Dutchman EQは、現代的なグラフィカル・パラメトリックEQの操作性と、アナログEQならではの音楽的なフィルター特性を融合したイコライザープラグインです。
+精密な周波数補正から、積極的なトーンシェイピングまで。複数のフィルター特性と独自のAnalog Stageにより、素材や目的に応じた柔軟な音作りを実現します。
+特定のヴィンテージ機器を模倣するのではなく、歴史的なアナログ回路と現代のデジタル信号処理、それぞれの長所を取り入れた独自のサウンドデザイン。
+ミキシング、マスタリング、ライブ配信、日常のリスニングまで、幅広い用途を想定して設計されています。
+
+Multi-Curve Filter Design
+複数のフィルター設計思想を採用。単なる周波数・ゲイン・Qの調整にとどまらず、目的に応じてフィルターの応答特性そのものを選択できます。
+
+Independent Analog Stage
+EQフィルターとは独立したアナログキャラクター処理。周波数補正と音色の質感を分けてコントロールでき、過度なサチュレーションに頼らない音作りが可能です。
+
+High-Precision DSP
+64-bit浮動小数点演算を活用した高精度な信号処理。繊細な周波数補正から積極的なイコライジングまで対応します。
+
+Interactive Graphical EQ
+周波数応答を視覚的に把握しながら、直感的に操作できるグラフィカルインターフェース。
+
+Pre / Post Real-Time Analyzer
+処理前後のスペクトラムを切り替えて表示。必要なときだけ使用できる、耳による判断を補助するアナライザー。
 
 [macOS Universal AU／VST3](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/download/v1.0.0/The-Dutchman-EQ-v1.0.0-macOS-Universal.zip) · [Windows x64 VST3](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/download/v1.0.0/The-Dutchman-EQ-v1.0.0-Windows-x64.zip) · [v1.0.0 リリース](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/tag/v1.0.0)
 
