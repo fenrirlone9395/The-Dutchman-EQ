@@ -1,0 +1,2 @@
+238e70de40641ecc85eb9f6b253a71232da4758c2e4b48c4dbc5b3b3aca2b045  The-Dutchman-EQ-v1.0.0-Windows-x64.zip
+ce20cb0af3cdc4599433b70fee17371d998b8eeb6dd6a27e2c8c152987b16722  The-Dutchman-EQ-v1.0.0-macOS-Universal.zip
