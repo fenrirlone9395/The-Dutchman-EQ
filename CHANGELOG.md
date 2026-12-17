@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.0.1
+
+- 下部フッターにプリセット管理（`PRESET` 一覧・`Reset to Default`・`LOAD`・`SAVE`）とステータス表示（サンプルレート／OS 倍率／レイテンシー）を追加。
+- `.dutchmaneq` 形式に全バンド・ANALOG・Output を保存（既存 EQ ステート XML の読込にも対応）。保存後に音色を編集するとプリセット名に `*` を表示。
+- プリセット読込・初期化時も `Bypass` と `RTA` 表示モードを維持し、旧 DAW セッション（v1.0.0 以前）の復元互換性を保持。
+- エディター左上にビルドバージョン（`v1.0.1`）を表示。
+
 ## v1.0.0
 
 - macOS Universal の AU／VST3 と Windows x64 VST3 を正式配布。

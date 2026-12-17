@@ -21,12 +21,12 @@ The Dutchman EQは、現代的なグラフィカル・パラメトリックEQの
 
 ## Download
 
-**Latest Release — v1.0.0**
+**Latest Release — v1.0.1**
 
-- **[macOS Universal — AU / VST3](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/download/v1.0.0/The-Dutchman-EQ-v1.0.0-macOS-Universal.zip)**
-- **[Windows x64 — VST3](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/download/v1.0.0/The-Dutchman-EQ-v1.0.0-Windows-x64.zip)**
+- **[macOS Universal — AU / VST3](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/download/v1.0.1/The-Dutchman-EQ-v1.0.1-macOS-Universal.zip)**
+- **[Windows x64 — VST3](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/download/v1.0.1/The-Dutchman-EQ-v1.0.1-Windows-x64.zip)**
 
-[リリースノート — v1.0.0](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/tag/v1.0.0)
+[リリースノート — v1.0.1](https://github.com/fenrirlone9395/The-Dutchman-EQ/releases/tag/v1.0.1)
 
 ---
 
@@ -122,6 +122,11 @@ EQ後段に配置された、全体のサウンドキャラクターをコント
 
 ピークとクリップを表示します。<br>
 メーターをクリックすると保持値をリセットできます。
+
+### プリセット（PRESET / LOAD / SAVE）
+
+下部フッターから `.dutchmaneq` 形式のプリセット保存・読込・一覧切替・初期化（`Reset to Default`）が行えます。<br>
+保存後に音色パラメータを変更するとプリセット名に `*` が表示されます。プリセットの読込・初期化時も `Bypass` と `RTA` 表示モードは維持されます。
 
 ---
 
